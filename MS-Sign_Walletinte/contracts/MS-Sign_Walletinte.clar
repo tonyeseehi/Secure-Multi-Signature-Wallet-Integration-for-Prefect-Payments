@@ -308,7 +308,6 @@
     (ok true)
   )
 )
-
 ;; Get wallet balance
 (define-read-only (get-balance)
   (var-get wallet-balance)

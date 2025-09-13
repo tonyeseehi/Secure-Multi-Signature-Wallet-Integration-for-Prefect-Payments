@@ -160,7 +160,6 @@
     true
   )
 )
-
 ;; Add a new authorized signer (requires existing signer authorization)
 (define-public (add-signer (new-signer principal))
   (begin

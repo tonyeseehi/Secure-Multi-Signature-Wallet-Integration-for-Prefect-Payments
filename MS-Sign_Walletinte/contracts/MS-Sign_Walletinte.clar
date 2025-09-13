@@ -231,7 +231,6 @@
     (ok current-nonce)
   )
 )
-
 ;; Sign a pending transaction
 (define-public (sign-transaction (tx-id uint))
   (let

@@ -260,7 +260,6 @@
     (ok true)
   )
 )
-
 ;; Execute a transaction when threshold is met
 (define-public (execute-transaction (tx-id uint))
   (let

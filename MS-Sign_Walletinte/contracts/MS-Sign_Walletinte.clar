@@ -201,7 +201,6 @@
     (ok amount)
   )
 )
-
 ;; Create a new transaction proposal
 (define-public (create-transaction 
   (recipient principal) 

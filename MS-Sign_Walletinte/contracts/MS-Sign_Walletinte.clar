@@ -192,7 +192,6 @@
     (ok true)
   )
 )
-
 ;; Deposit STX to wallet
 (define-public (deposit (amount uint))
   (begin

@@ -299,7 +299,6 @@
 )
 
 ;; Emergency functions
-
 ;; Update signature threshold (requires majority approval)
 (define-public (update-threshold (new-threshold uint))
   (begin

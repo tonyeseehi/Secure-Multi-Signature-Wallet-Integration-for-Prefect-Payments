@@ -175,7 +175,6 @@
     (ok true)
   )
 )
-
 ;; Remove an authorized signer
 (define-public (remove-signer (signer principal))
   (begin
